@@ -5,6 +5,9 @@ Portable backup of Yisen's personal Codex skills.
 ## Included skills
 
 - `brainstorm-first`
+- `codex-ppt`
+- `frontend-design-codex`
+- `ponytail`
 - `portfolio-tencent-destination`
 - `vibe-coding-mature-deps`
 
@@ -29,4 +32,3 @@ The installer copies each folder from `skills` into `$env:CODEX_HOME\skills`. If
 `portfolio-tencent-destination` refers to files under `D:\photography protfolio`. Recreate that project path on the destination computer, or update the paths in its `SKILL.md`.
 
 No credentials or Tencent Cloud secret keys are stored in this repository.
-
