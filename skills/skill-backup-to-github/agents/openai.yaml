@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Backup to GitHub"
+  short_description: "Back up personal Codex skills to GitHub"
+  default_prompt: "Back up my installed personal Codex skills to GitHub."
