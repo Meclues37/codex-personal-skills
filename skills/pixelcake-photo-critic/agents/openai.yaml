@@ -1,0 +1,7 @@
+interface:
+  display_name: "Pixelcake 摄影指导"
+  short_description: "Pixelcake 后期指导与作品质量评分"
+  default_prompt: "Use $pixelcake-photo-critic to critique my photograph and guide a Pixelcake edit."
+
+policy:
+  allow_implicit_invocation: true
