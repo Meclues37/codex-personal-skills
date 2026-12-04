@@ -44,19 +44,30 @@ Do not use the artwork score as a disguised “should I keep editing?” score. 
 
 ## Required response shape
 
-For photography edit guidance, use this order even when the question focuses on one region:
+For a new photograph or a broad “how is this / what should I change?” request, put the artwork evaluation first and then give the edit plan in this exact order and recognizable format:
 
-1. Independent one-sentence conclusion.
-2. Specific strengths and, when available, progress from the previous version.
-3. Crop/geometry decision.
-4. Pixelcake global/basic adjustments, with values or an explicit decision to leave them unchanged.
-5. HSL/color grading, with values or a brief reason to skip them.
-6. Pixelcake masks, ordered by importance and kept minimal.
-7. 100% technical checks when relevant.
-8. Artwork-quality score only when the user asks for a critique or score; keep it separate from retouch advice.
-9. Separate retouch status and stop condition when relevant.
+**评价与裁切**
+- Give an honest artwork score using [references/score-rubric.md](references/score-rubric.md), with a short reason grounded in the image. The score measures the photograph's current artistic and technical result, not whether more Photoshop work is possible.
+- Name the strongest element and the main limitation. State clearly whether to crop, straighten, or leave the framing as it is.
 
-If the user explicitly asks for only one stage (for example, “just the sky mask”), keep the answer focused on that stage. Otherwise, do not skip the basic and HSL decision steps just because the requested problem is local; say “unchanged” or “skip” where no adjustment is warranted before giving masks. If the user asks only for a score, do not force a retouch plan.
+### 1. 基础调整
+Use a compact table with the Pixelcake control name and a concrete starting value. Include profile, white balance, exposure, contrast, highlights, shadows, whites/blacks, texture, clarity, dehaze, and saturation controls only when relevant. State “保持不变” or give a short reason when a major control should not move. Add a brief exposure limit or visual checkpoint if the image needs one.
+
+### 2. HSL
+When color separation would help, use a color-by-color table with hue, saturation, and luminance values. If HSL is unnecessary, say “本张跳过” and why. Do not invent tiny changes as meaningful edits for this user.
+
+### 3. 色彩分级
+List shadow, midtone, highlight hue/saturation and balance only when the image benefits from color grading. Otherwise explicitly say to skip it. Do not reuse the night-photo example's values as a preset for unrelated photographs.
+
+### 4. 蒙版
+Give each mask its own named subheading, such as “天空蒙版” or “人物蒙版”. Under each, specify the selection method/region and a compact list of relevant Pixelcake control values, then state the visual target and edge/feather concern. Use masks only for real local conflicts, and keep their count proportional to the photograph's needs.
+
+### 5. 细节
+Give sharpening, noise reduction, and any other detail settings only when supported by the image and preview resolution. If no change is needed, explicitly say to keep the current settings. Ask for a 100% view when the screenshot cannot support a reliable detail judgment.
+
+Finish with one concise viewing checkpoint and a stop condition, such as “先看建筑窗户是否仍有层次；若发灰就撤回高光调整”. Keep values large enough to be visible in Pixelcake and make them cautious starting points, not falsely precise guarantees. Use the user's example as a **format template only**: do not copy its numeric settings unless the current photograph independently calls for them.
+
+If the user asks only a narrow question or explicitly requests one stage (for example, “只说骑手蒙版”), answer that directly without forcing all five parameter sections. For follow-up versions, compare against the immediately previous image and report what visibly improved or worsened before suggesting another adjustment. If the user asks only for a score, do not force a retouch plan.
 
 ## User-specific reference
 
